@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-042835-F94D-WStateBondDimensionCubicRootLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "The conjecture is that\n$$\nd(n)\\in\\Omega(n^{1/3}).\n$$\nIn full, there exist a real number $a>0$ and a positive integer $N$ such that\n$$\n\\forall n\\in\\mathbb N,\\quad n\\ge N\\ \\Longrightarrow\\ d(n)\\ge a\\,n^{1/3}.\n$$\nEquivalently, there exist $c>0$ and a positive integer $N$ such that for every $n\\ge N$, every positive bond dimension $d$, and every pair of complex matrices giving the representation in the assumptions, one has\n$$\nc n\\le d^3.\n$$\nThe equivalence follows by cubing the bound and using the minimality and attainability of $d(n)$.",
+          "title": "Cubic-root lower bound conjecture for the translation-invariant W-state bond dimension",
+          "value": "A proof would establish a uniform cubic-root lower bound on the minimum size of the matrices representing W-states under periodic boundary conditions. It would sharpen the lower bounds with exponents approaching one third reported in the source."
+        },
+        "zh": {
+          "statement": "猜想断言\n$$\nd(n)\\in\\Omega(n^{1/3}).\n$$\n完整的量词表述是存在实数 $a>0$ 和正整数 $N$，使得\n$$\n\\forall n\\in\\mathbb N,\\quad n\\ge N\\ \\Longrightarrow\\ d(n)\\ge a\\,n^{1/3}.\n$$\n等价地，存在 $c>0$ 和正整数 $N$，使得对每个 $n\\ge N$、每个正整数键维数 $d$ 以及每一对满足上述表示条件的复矩阵，都有\n$$\nc n\\le d^3.\n$$\n两种表述的等价性来自立方运算以及 $d(n)$ 是可达到的最小值。",
+          "title": "W 态平移不变矩阵乘积态最小键维数的立方根下界猜想",
+          "value": "证明该猜想将为周期边界条件下 W 态矩阵乘积态表示的最小矩阵尺寸建立统一的立方根下界，并加强原文所述指数趋近三分之一的已有下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "David Pérez-García",
+          "Frank Verstraete",
+          "Michael Wolf",
+          "J. Cirac"
+        ],
+        "locator": "Section Four, page seventeen, first paragraph above Table Two of the 2023 restatement. See also Section One, page two, and Section Two, Definitions Two through Five, pages four and five. The conjecture is attributed there to reference one.",
+        "path": "README.md",
+        "prior_credit": "Klimov, Sengupta and Biamonte explicitly restate the conjecture and attribute it to Pérez-García, Verstraete, Wolf and Cirac. The earlier work is listed in the bibliography as Matrix product state representations, published in 2007. The exact conjecture passage in that work and the year of its first formulation remain unverified. The weaker lower bounds are credited in the restatement to Michalek and Shitov.",
+        "revision": "7cf654809a4c1c708e44f94a592f9f95e98e9b41",
+        "sha256": "c4b4f650256bf1f13b94fa05396f015bedee7e972703bda85ee5a4542cd02526"
+      },
+      "state": "preparing",
+      "target_digest": "45c9a4fbfd970d92f3e10ff53e938e55b5acc6019b0781042bced31938ad1f2a"
+    }
+  }
 }
