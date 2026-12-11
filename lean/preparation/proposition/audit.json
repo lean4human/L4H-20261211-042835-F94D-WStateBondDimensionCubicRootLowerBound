@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Positivity of the threshold excludes order zero. The order equal to the threshold is included, and orders below it need no estimate.",
+      "clause": "eventual-uniform-quantifiers",
+      "conclusion": "The cubic inequality must hold for every valid representation of each order at or above the chosen threshold with the same constant throughout.",
+      "definitions": "The threshold is a natural number and the bound constant is real. The Lean threshold comparison uses the same natural order as the eventual comparison in the source.",
+      "dependencies": "The eventual interpretation comes from the explicit Omega assertion on page seventeen. Passing to a positive integer threshold and cubing preserve the eventual lower bound.",
+      "hypotheses": "The order must lie at or above the common threshold, the dimension must be positive, and the pair must realize the normalized state at that order.",
+      "nonvacuity": "Section Two following Definition Five states existence for every translation-invariant state. The normalized W state is translation invariant and therefore supplies admissible representations at every positive order.",
+      "quantifiers": "Section Four asserts an eventual lower bound. One positive real constant and one positive natural threshold are fixed before the universal quantifiers for the order, bond dimension and representing pair.",
+      "scope_and_credit": "Klimov, Sengupta and Biamonte explicitly restate this open conjecture in Section Four and attribute it to their first reference.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural dimension may be one. The positivity hypotheses exclude empty matrix indices and length-zero words, with no further restriction on the matrix entries.",
+      "clause": "periodic-site-independent-representation",
+      "conclusion": "The product is taken in increasing order of site indices before the trace. The target requires the source coefficient for every word using that one ordered construction.",
+      "definitions": "Definition Two and Equation Five use two square complex matrices with the same bond dimension. The Lean function on the two-element finite type indexes exactly that pair, and the trace gives the periodic contraction.",
+      "dependencies": "Equation Five fixes the cyclic trace convention and Definition Four supplies its W-state coefficients. The target uses the standard Mathlib list product and matrix trace.",
+      "hypotheses": "Each matrix is indexed by the same finite set of size equal to the positive bond dimension. Each word uses the same pair at every site, with the word selecting a factor at that site.",
+      "nonvacuity": "The existence statement following Definition Five applies under the periodic and site-independent convention of Definition Two. It ensures the trace hypothesis is attainable for each positive order.",
+      "quantifiers": "For each permitted order and positive dimension the target ranges over all complex matrix pairs. After the pair is fixed the trace condition quantifies over every binary word.",
+      "scope_and_credit": "The representation used here is the one defined by Klimov, Sengupta and Biamonte in Section Two, page four, with the W-state specialization on page five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality and inequality branches partition the binary words. The trace condition includes the all-zero word, and the order-one normalization is well defined.",
+      "clause": "normalized-binary-word-amplitudes",
+      "conclusion": "The trace equals the reciprocal of the real square root of the order, cast to the complex numbers, exactly on weight-one words. Every other word has zero trace.",
+      "definitions": "Definitions Three and Four and Equations Seven and Eight give a single common reciprocal square root coefficient on weight-one words. Summing the binary values of the letters computes their weight in Lean.",
+      "dependencies": "The coefficient is obtained directly from Equations Seven and Eight and is matched against the ordered trace from Equation Five.",
+      "hypotheses": "The order is positive and the matrices are complex. The equality is imposed for both branches of the weight test on each binary word.",
+      "nonvacuity": "Every positive order has a binary word containing exactly one one. Its coefficient is nonzero because the square root of the order is positive, so the normalized state is nonzero.",
+      "quantifiers": "The trace equality ranges over all functions from the finite site set to the two-letter alphabet. The weight is computed over all sites of each such word.",
+      "scope_and_credit": "The normalization and the exact trace conditions are taken from Section Two, page five, of the Klimov, Sengupta and Biamonte restatement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order and dimension are positive before the bound is applied. Cubing and taking cube roots preserve the inequality on these nonnegative real quantities.",
+      "clause": "minimum-dimension-and-cubic-inequality",
+      "conclusion": "Cubing the source lower bound gives the cubed positive constant times the order at most the cube of the minimum dimension. This extends to every larger admissible dimension. Conversely, at an attaining pair one may take the positive cube root of the uniform constant to recover the source bound.",
+      "definitions": "Definition Five takes the least positive integer dimension among existing representations. The Lean target expresses the estimate using each admissible dimension and real casts for the order and dimension.",
+      "dependencies": "The correspondence uses the existence noted after Definition Five, well-ordering of positive integer dimensions and monotonicity of the cube and cube root.",
+      "hypotheses": "For each positive order the set of admissible dimensions is nonempty by the source existence statement and has a least member by well-ordering. Thus that least dimension is attained by a representing pair.",
+      "nonvacuity": "Because a minimizing pair exists at every positive order, the implication over all representations tests the actual minimum. The resulting lower bound speaks about the same function as the original conjecture.",
+      "quantifiers": "The eventual estimate over attained minimum dimensions is equivalent to an eventual estimate over every admissible pair. The constant and threshold remain fixed independently of the order and the pair.",
+      "scope_and_credit": "Page seventeen records the lower bound as open. Theorem One supplies a separate upper bound, and the previously proved lower bounds reported in reference eleven use smaller exponents.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8324c5f9b010fb4d439c7e36b20c61ce587627f2018436cacad4d337dfe39f8f",
+  "repository": "lean4human/L4H-20261211-042835-F94D-WStateBondDimensionCubicRootLowerBound",
+  "reviewer_operation": "site-review-Kj71J6dgTMdnlSy3ZD0u0dAgb1-l7PIjaTK5G3n-fPU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The review covers the full conjecture explicitly restated in Section Four, page seventeen, and all the representation conditions in Definitions Two through Five. It checks a common positive constant and eventual threshold, all positive dimensions and complex site-independent matrix pairs, the ordered periodic trace on every binary word, both normalized coefficient branches, and the cubic lower inequality. The minimum exists and is attained as in Definition Five, giving both directions between the source assertion and the frozen target. The mathematical statement is directly evidenced by the 2023 restatement and its attribution to reference one is stated there; the exact earlier passage remains unverified.",
+  "source_digest": "c4b4f650256bf1f13b94fa05396f015bedee7e972703bda85ee5a4542cd02526",
+  "target_id": "proposition"
+}
