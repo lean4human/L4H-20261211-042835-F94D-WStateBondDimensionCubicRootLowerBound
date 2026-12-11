@@ -24,6 +24,30 @@
           "value": "证明该猜想将为周期边界条件下 W 态矩阵乘积态表示的最小矩阵尺寸建立统一的立方根下界，并加强原文所述指数趋近三分之一的已有下界。"
         }
       },
+      "review": {
+        "boundary_cases": "The threshold includes its endpoint and excludes order zero. Positive bond dimensions include one, and both the weight-one coefficient and all zero coefficients are required at all included orders.",
+        "correspondence": {
+          "conclusion": "For every admissible representation at every sufficiently large order, the cube of its bond dimension is at least the order multiplied by a fixed positive constant.",
+          "correspondence": "Cubing the eventual bound for the least dimension gives the inequality for every admissible dimension. Applying the inequality to an attaining pair and taking cube roots recovers the original eventual bound.",
+          "definitions": "Section Two, Definitions Two through Five, identifies the complex site-independent pair, its periodic trace coefficients, the normalized W state and its minimum admissible bond dimension.",
+          "hypotheses": "The order and bond dimension are positive. The same two complex square matrices are used at every site, and the trace coefficient condition ranges over all binary words of the given order.",
+          "reviewer": "site-review-Kj71J6dgTMdnlSy3ZD0u0dAgb1-l7PIjaTK5G3n-fPU",
+          "scope": "The recorded conjecture is the separate asymptotic lower bound on page seventeen. The same page separately asks about pointwise optimality, the order-six value, improvements to the upper estimate and monotonicity.",
+          "source_statement": "Section Four, page seventeen of arXiv version two explicitly states the cubic-root asymptotic lower-bound conjecture in the first paragraph above Table Two."
+        },
+        "dependencies": "The definitions and quantitative conjecture come from Sections Two and Four of arXiv version two. The equivalence uses that attainable minimum and monotonicity of the cube; the Lean statement imports Mathlib.",
+        "domains": "The order, threshold and dimension are natural numbers with the stated positivity conditions. Words take values in the binary alphabet, matrix entries are complex, and the bound is a real inequality.",
+        "evidence": {
+          "audit_sha256": "9723d50fcd3f0d0e5a5ab2bc80f2d8ef098ac215c540f17fb97fc1b87c71f8af",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8324c5f9b010fb4d439c7e36b20c61ce587627f2018436cacad4d337dfe39f8f"
+        },
+        "nonvacuity": "The W state is translation invariant and the representation existence assertion following Definition Five applies. Positive integer bond dimensions then attain a minimum at each positive order.",
+        "preparer": "site-publication-7cf654809a4c1c708e44f94a592f9f95e98e9b41",
+        "reviewer": "site-review-Kj71J6dgTMdnlSy3ZD0u0dAgb1-l7PIjaTK5G3n-fPU",
+        "source_sha256": "c4b4f650256bf1f13b94fa05396f015bedee7e972703bda85ee5a4542cd02526",
+        "target_digest": "45c9a4fbfd970d92f3e10ff53e938e55b5acc6019b0781042bced31938ad1f2a"
+      },
       "source": {
         "authors": [
           "David Pérez-García",
@@ -37,7 +61,7 @@
         "revision": "7cf654809a4c1c708e44f94a592f9f95e98e9b41",
         "sha256": "c4b4f650256bf1f13b94fa05396f015bedee7e972703bda85ee5a4542cd02526"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "45c9a4fbfd970d92f3e10ff53e938e55b5acc6019b0781042bced31938ad1f2a"
     }
   }
